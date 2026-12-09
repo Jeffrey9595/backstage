@@ -37,6 +37,7 @@
 import Product from "../services/login";
 const _product = new Product();
 export default {
+  name: "BackstageLogin",
   component: {},
   data() {
     return {
@@ -60,9 +61,7 @@ export default {
   },
   methods: {
     submit() {
-      console.log(this.ruleForm);
       _product.login(this.ruleForm).then(res => {
-        console.log(res);
         if(res.data.code==200){
           localStorage.setItem('token',JSON.stringify(res.data.data.token))
           this.$router.push({

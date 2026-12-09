@@ -1,8 +1,11 @@
 # vue
 
 ## Project setup
-```
-npm install
+
+Use Node.js 22 LTS.
+
+```sh
+npm ci
 ```
 
 ### Compiles and hot-reloads for development

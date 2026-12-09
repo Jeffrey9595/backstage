@@ -7,6 +7,7 @@
 
 <script>
   export default {
+    name: 'BackstageHeader',
     data() {
       return {
         isCollapse: true,

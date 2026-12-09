@@ -5,7 +5,7 @@
     </div>
     <div class="layout-content">
       <div class="layout-content-header">
-        <Header @toggle="isCollapse"></Header>
+        <BackstageHeader @toggle="isCollapse"></BackstageHeader>
       </div>
 
       <el-breadcrumb separator="/">
@@ -19,11 +19,12 @@
 
 <script>
   import sideBar from '../Component/backstage_sidebar'
-  import Header from '../Component/backstageHeader/header'
+  import BackstageHeader from '../Component/backstageHeader/header'
   export default {
+    name: 'BackstageLayout',
     components: {
       sideBar,
-      Header
+      BackstageHeader
     },
     data() {
       return {
@@ -52,7 +53,6 @@
           }].concat(matched)
         }
         this.levelList = matched
-        console.log(this.levelList)
       }
     },
     created() {
